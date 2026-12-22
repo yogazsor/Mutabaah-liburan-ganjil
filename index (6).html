@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F5E4D">
+<title>Laporan Kegiatan Positif Liburan Sekolah</title>
+<link rel="manifest" href='data:application/manifest+json,{"name":"Laporan Kegiatan Positif Liburan Sekolah","short_name":"Kegiatan Positif","display":"standalone","background_color":"%23ffffff","theme_color":"%230F5E4D"}'>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--utama:#0F5E4D;--dua:#3B5B92;color-scheme:light}
+:root[data-warna=biru]{--utama:#1d4ed8;--dua:#0e7490}
+:root[data-warna=ungu]{--utama:#6d28d9;--dua:#a8457a}
+:root[data-warna=jingga]{--utama:#b4530a;--dua:#9f1239}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:linear-gradient(180deg,#e6f4ee,#fff 340px) no-repeat #fff;color:#17231F;min-height:100%}
+main{max-width:760px;margin:auto;padding:16px 16px calc(150px + env(safe-area-inset-bottom,0px))}
+h1{font-size:1.4rem;margin:8px 0}h2{font-size:1rem;margin:20px 0 8px;color:#3B5B92}
+input,select,button{font:inherit;padding:11px 12px;border-radius:12px;border:1px solid #cfdcd6;background:#fff;color:inherit;max-width:100%}
+button{background:var(--utama);color:#fff;border:0;font-weight:600;cursor:pointer}
+button.alt{background:#eef4f1;color:var(--utama)}
+.stack{display:grid;gap:10px}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #e3ebe7}
+.row input[type=checkbox]{width:26px;height:26px;accent-color:var(--utama)}
+.row input[type=number]{width:80px}
+.tl{border-left:3px solid #C9932E;padding-left:14px}
+nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;gap:4px;padding:8px;border-radius:20px;background:#ffffffcc;backdrop-filter:blur(14px);box-shadow:0 4px 24px #0002}
+nav button{flex:1;background:none;color:#17231F;padding:10px 4px;font-size:.85rem}
+nav button.on{background:var(--utama);color:#fff}
+.tbl{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{text-align:left;padding:8px;border-bottom:1px solid #e3ebe7;white-space:nowrap}
+progress{width:100%;accent-color:#C9932E;height:10px}
+.note{background:#fdf5e4;padding:10px;border-radius:12px;font-size:.85rem}
+@media(min-width:1000px){nav{top:0;bottom:0;left:0;right:auto;width:220px;flex-direction:column;border-radius:0}nav button{flex:none;text-align:left;padding:12px}main{padding-left:240px;max-width:1100px}}
+small{display:block;color:#5d6f68;font-weight:400;font-size:.78rem}
+.hero{background:linear-gradient(135deg,var(--utama),var(--dua));color:#fff;border-radius:22px;padding:20px;margin:8px 0 14px;box-shadow:0 8px 24px #00000033}
+.hero small{color:#e4efec}.hero input{margin-top:12px;width:100%;color:#17231F}
+.kartu{background:#fff;border-radius:20px;padding:4px 16px 8px;margin:14px 0;box-shadow:0 4px 18px #00000014;border-top:5px solid var(--w,var(--utama))}
+.kartu h2{color:var(--w,var(--utama))}.kartu .row:last-child{border:0}
+.row>span:first-child{flex:1;min-width:150px;font-weight:600}
+.udzur{display:flex;gap:6px;align-items:center;font-size:.82rem;background:#fdf5e4;padding:6px 10px;border-radius:99px}
+.pin{display:flex;gap:8px}.pin input{flex:1;min-width:0}
+button{min-height:46px}.simpan{width:100%;font-size:1.05rem}
+.waktu{width:90px;text-align:center}
+.tilawah{border-bottom:1px solid #e3ebe7;padding-bottom:6px}.tilawah .row{border:0;padding:8px 0}.tilawah .row~.row{padding-left:14px}
+[data-mode=gelap]{color-scheme:dark}
+[data-mode=gelap] body{background:#0f1614;color:#e8efec}
+[data-mode=gelap] :is(input,select,textarea,.kartu){background:#19231f;color:#e8efec;border-color:#35473f}
+[data-mode=gelap] .hero input{background:#fff;color:#17231F;color-scheme:light}
+[data-mode=gelap] nav{background:#19231fee}[data-mode=gelap] nav button{color:#e8efec}[data-mode=gelap] nav button.on{color:#fff}
+[data-mode=gelap] :is(.row,td,th,.tilawah){border-color:#2b3a34}
+[data-mode=gelap] :is(.udzur,.note){background:#3a3020}[data-mode=gelap] button.alt{background:#26332e;color:#e8efec}
+[data-mode=gelap] small{color:#a9bbb4}[data-mode=gelap] .hero small{color:#e4efec}[data-mode=gelap] .kartu h2{filter:brightness(1.8)}
+.tema{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.tema label{flex:1;min-width:130px;font-size:.85rem}.tema select{display:block;width:100%}
+.bar{display:grid;grid-template-columns:minmax(70px,130px) 1fr 44px;gap:8px;align-items:center;margin:8px 0;font-size:.82rem}
+.bar i{height:12px;background:#8883;border-radius:9px;overflow:hidden}.bar b{display:block;height:100%;background:var(--utama)}.bar em{font-style:normal;text-align:right}
+.donat{width:130px;aspect-ratio:1;border-radius:50%;margin:8px auto;display:grid;place-content:center;background:radial-gradient(closest-side,#fff 68%,#0000 70%),conic-gradient(var(--utama) calc(var(--p)*1%),#8883 0);font-weight:800;font-size:1.4rem}
+[data-mode=gelap] .donat{background:radial-gradient(closest-side,#19231f 68%,#0000 70%),conic-gradient(var(--utama) calc(var(--p)*1%),#8883 0)}
+</style>
+</head>
+<body>
+<main id="app">Memuat…</main>
+<script type="module">
+const IS_PREVIEW = false;
+// ISI DUA BARIS INI dari Supabase: Project Settings > API
+const SUPABASE_URL = 'https://uebtcgxxfagrftyyhdfd.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_qy9yjjMkCtv-VEjSW9M5OQ_jWcDz_Bb'; // publishable / anon key, BUKAN secret key
+
+const SHOLAT=['subuh','zuhur','asar','magrib','isya'];
+const CEK={matsuratPagi:"Al-Ma'tsurat pagi",matsuratSore:"Al-Ma'tsurat sore",olahraga:'Olahraga',baca:'Baca buku',kamar:'Membereskan kamar',ortu:'Membantu orang tua'};
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ymd=(n=0)=>{const d=new Date();d.setDate(d.getDate()-n);return d.toLocaleDateString('sv')};
+const DATA={"7A":[],"7B":[],"7C":[],"7D":[],"7E":[],"7F":[],"7G":[],"7H":[],"8A":[],"8B":[],"8C":[],"8D":[],"8E":[],"8F":[],"8G":[],"9A":[],"9B":[],"9C":[],"9D":[],"9E":[],"9F":[],"9G":[]}; // data sekolah 2026/2027
+const KELAS_PUTRI=["7E", "7F", "7G", "7H", "8D", "8E", "8F", "8G", "9E", "9F", "9G"];
+const KELAS=Object.keys(DATA);
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const kunci=(kelas,nama)=>slug(kelas+' '+nama).slice(0,60);
+const SISWA=Object.entries(DATA).flatMap(([kelas,a])=>a.map(nama=>({kelas,nama,em:kunci(kelas,nama),aktif:true})));
+const gabung=a=>[...new Map([...SISWA,...a].map(x=>[x.em,x])).values()];
+const email=id=>id.includes('@')?id:id+'@mutabaah.app';
+const $=s=>document.querySelector(s);
+const SURAT=["Al-Fatihah", "Al-Baqarah", "Ali 'Imran", "An-Nisa'", "Al-Ma'idah", "Al-An'am", "Al-A'raf", "Al-Anfal", "At-Taubah", "Yunus", "Hud", "Yusuf", "Ar-Ra'd", "Ibrahim", "Al-Hijr", "An-Nahl", "Al-Isra'", "Al-Kahf", "Maryam", "Taha", "Al-Anbiya'", "Al-Hajj", "Al-Mu'minun", "An-Nur", "Al-Furqan", "Asy-Syu'ara'", "An-Naml", "Al-Qasas", "Al-'Ankabut", "Ar-Rum", "Luqman", "As-Sajdah", "Al-Ahzab", "Saba'", "Fatir", "Yasin", "As-Saffat", "Sad", "Az-Zumar", "Gafir", "Fussilat", "Asy-Syura", "Az-Zukhruf", "Ad-Dukhan", "Al-Jasiyah", "Al-Ahqaf", "Muhammad", "Al-Fath", "Al-Hujurat", "Qaf", "Az-Zariyat", "At-Tur", "An-Najm", "Al-Qamar", "Ar-Rahman", "Al-Waqi'ah", "Al-Hadid", "Al-Mujadalah", "Al-Hasyr", "Al-Mumtahanah", "As-Saff", "Al-Jumu'ah", "Al-Munafiqun", "At-Tagabun", "At-Talaq", "At-Tahrim", "Al-Mulk", "Al-Qalam", "Al-Haqqah", "Al-Ma'arij", "Nuh", "Al-Jinn", "Al-Muzzammil", "Al-Muddassir", "Al-Qiyamah", "Al-Insan", "Al-Mursalat", "An-Naba'", "An-Nazi'at", "'Abasa", "At-Takwir", "Al-Infitar", "Al-Mutaffifin", "Al-Insyiqaq", "Al-Buruj", "At-Tariq", "Al-A'la", "Al-Gasyiyah", "Al-Fajr", "Al-Balad", "Asy-Syams", "Al-Lail", "Ad-Duha", "Asy-Syarh", "At-Tin", "Al-'Alaq", "Al-Qadr", "Al-Bayyinah", "Az-Zalzalah", "Al-'Adiyat", "Al-Qari'ah", "At-Takasur", "Al-'Asr", "Al-Humazah", "Al-Fil", "Quraisy", "Al-Ma'un", "Al-Kausar", "Al-Kafirun", "An-Nasr", "Al-Lahab", "Al-Ikhlas", "Al-Falaq", "An-Nas"];
+const AYAT=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+const bacaan=x=>x.surat1&&x.surat2?`${SURAT[x.surat1-1]} ${x.ayat1} s.d. ${SURAT[x.surat2-1]} ${x.ayat2}`:'-';
+const POIN_MINUS=10; // poin yang dikurangi untuk tiap kekurangan
+function kurang(d){
+  const h=d.udzur_dhuha||SHOLAT.every(k=>d['udzur_'+k]);
+  return [[!h&&!(d.dhuha>=2),'Dhuha kurang dari 2 rakaat'],[!d.matsuratPagi,"Tidak membaca Al-Ma'tsurat pagi"],[!d.matsuratSore,"Tidak membaca Al-Ma'tsurat sore"],[!d.olahraga,'Tidak olahraga'],[!d.baca,'Tidak membaca buku'],[!d.kamar,'Tidak membereskan kamar'],[!d.ortu,'Tidak membantu orang tua'],[!(d.tilawah>=2),'Tilawah kurang dari 2 halaman']].filter(x=>x[0]).map(x=>x[1]);
+}
+const skor=d=>100-POIN_MINUS*kurang(d).length;
+const aturanPoin=putri=>`<details class="kartu" style="padding:14px 16px"><summary><b>Aturan poin (ketuk untuk membaca)</b></summary>
+<p>Target setiap hari <b>100 poin</b>. Poin dikurangi <b>${POIN_MINUS}</b> untuk tiap hal berikut:</p>
+<ul style="padding-left:20px;margin:8px 0">${['Sholat dhuha kurang dari 2 rakaat (jika tidak berhalangan)',"Tidak membaca Al-Ma'tsurat pagi","Tidak membaca Al-Ma'tsurat sore",'Tidak tilawah Al-Qur\'an atau kurang dari 2 halaman','Tidak olahraga','Tidak membaca buku','Tidak membereskan kamar','Tidak membantu orang tua'].map(x=>`<li>${x}</li>`).join('')}</ul>
+${putri?'<p>Jika sholat subuh berhalangan atau haid, sholat dhuha dianggap berhalangan dan tidak mengurangi poin.</p>':''}
+<small>Poin dihitung setelah menekan Simpan laporan.</small></details>`;
+
+let db;
+if(IS_PREVIEW){
+  const users=Object.fromEntries(SISWA.map(x=>[x.em,{...x,uid:x.em}]));
+  const lap={}; const pin=Object.fromEntries(SISWA.map(x=>[x.em,'123456']));pin.walas='098765'; // hanya untuk mode preview
+  const simpanBaru=()=>{try{localStorage.setItem('siswaBaru',JSON.stringify(Object.values(users).filter(u=>!SISWA.some(x=>x.em===u.em)).map(({em,nama,kelas,aktif})=>({em,nama,kelas,aktif}))))}catch{}};
+  try{for(const u of JSON.parse(localStorage.getItem('siswaBaru')||'[]')){users[u.em]={...u,uid:u.em};pin[u.em]='123456'}}catch{}
+  db={
+    async login(id,pw){if(pin[id]!==pw)throw 0;
+      return id==='walas'?{admin:true,nama:'Admin'}:Object.values(users).find(u=>u.em===id&&u.aktif)||Promise.reject()},
+    async logout(){},
+    async get(id){return lap[id]},
+    async save(id,d,versi){if((lap[id]?.ubah||0)!==versi)throw new Error('BERUBAH');lap[id]=d},
+    async mine(uid){return Object.values(lap).filter(x=>x.uid===uid)},
+    async range(a,b){return Object.values(lap).filter(x=>x.tanggal>=a&&x.tanggal<=b)},
+    async users(){return Object.values(users)},
+    async daftar(){return Object.values(users).filter(u=>u.aktif)},
+    async add(u,pw){if(pin[u.em])throw new Error('Nama sudah terdaftar di kelas ini');pin[u.em]=pw;users[u.em]={...u,uid:u.em,aktif:true};simpanBaru()},
+    async edit(uid,p){Object.assign(Object.values(users).find(u=>u.uid===uid),p);simpanBaru()}
+  };
+}else{
+  const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  const buat=kunciSimpan=>createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:false,storageKey:kunciSimpan}});
+  const sb=buat('utama'), second=buat('daftar');
+  const cek=({data,error})=>{if(error)throw error;return data};
+  const semua=async f=>{const out=[];for(let i=0;;i+=1000){const d=cek(await f().range(i,i+999));out.push(...d);if(d.length<1000)return out}};
+  db={
+    async login(id,pw){
+      const {user}=cek(await sb.auth.signInWithPassword({email:email(id),password:pw}));
+      if(id==='walas'){if(!cek(await sb.from('admins').select().eq('uid',user.id).maybeSingle()))throw 0;return {admin:true,nama:'Admin'}}
+      const u=cek(await sb.from('siswa').select().eq('uid',user.id).maybeSingle());if(!u?.aktif)throw 0;return u},
+    logout:()=>sb.auth.signOut(),
+    async get(id){const [uid,tanggal]=id.split('_');return cek(await sb.from('laporan').select('data').eq('uid',uid).eq('tanggal',tanggal).maybeSingle())?.data},
+    async save(id,d,versi){
+      const baris={uid:d.uid,tanggal:d.tanggal,data:d,ubah:d.ubah};
+      if(!versi){const {error}=await sb.from('laporan').insert(baris);if(error)throw error.code==='23505'?new Error('BERUBAH'):error;return}
+      if(!cek(await sb.from('laporan').update(baris).eq('uid',d.uid).eq('tanggal',d.tanggal).eq('ubah',versi).select('uid')).length)throw new Error('BERUBAH')},
+    async mine(uid){return (await semua(()=>sb.from('laporan').select('data').eq('uid',uid).order('tanggal'))).map(x=>x.data)},
+    async range(a,b){return (await semua(()=>sb.from('laporan').select('data').gte('tanggal',a).lte('tanggal',b).order('tanggal').order('uid'))).map(x=>x.data)},
+    users:()=>semua(()=>sb.from('siswa').select().order('uid')),
+    daftar:()=>semua(()=>sb.rpc('daftar_nama')),
+    async add(u,pw,sendiri){
+      const c=sendiri?sb:second, isi={email:email(u.em),password:pw};
+      let {data,error}=await c.auth.signUp(isi);
+      if(error){({data,error}=await c.auth.signInWithPassword(isi));if(error)throw new Error('Nama sudah terdaftar, pilih dari daftar')}
+      if(!data.session)throw new Error('Matikan "Confirm email" di pengaturan Supabase');
+      const {error:e}=await sb.from('siswa').insert({uid:data.user.id,em:u.em,nama:u.nama,kelas:u.kelas});
+      if(e&&e.code!=='23505')throw e;
+      if(!sendiri)await second.auth.signOut()},
+    async edit(uid,p){cek(await sb.from('siswa').update(p).eq('uid',uid))}
+  };
+}
+
+const tema={mode:'otomatis',warna:'hijau'};
+try{Object.assign(tema,JSON.parse(localStorage.getItem('tema')||'{}'))}catch{}
+const sistem=matchMedia('(prefers-color-scheme: dark)');
+function pakaiTema(){const r=document.documentElement;r.dataset.mode=tema.mode==='otomatis'?(sistem.matches?'gelap':'terang'):tema.mode;r.dataset.warna=tema.warna}
+sistem.onchange=pakaiTema;pakaiTema();
+function pilihTema(el){
+  const pilih=(k,t,o)=>`<label>${t}<select data-t="${k}">${o.map(([v,n])=>`<option value="${v}" ${tema[k]===v?'selected':''}>${n}</option>`).join('')}</select></label>`;
+  el.insertAdjacentHTML('beforeend',`<div class="tema">${pilih('mode','Tampilan',[['otomatis','Ikuti perangkat'],['terang','Terang'],['gelap','Gelap']])}${pilih('warna','Warna',[['hijau','Hijau'],['biru','Biru'],['ungu','Ungu'],['jingga','Jingga']])}</div>`);
+  el.querySelectorAll('[data-t]').forEach(x=>x.onchange=()=>{tema[x.dataset.t]=x.value;pakaiTema();try{localStorage.setItem('tema',JSON.stringify(tema))}catch{}});
+}
+let me,page,tgl=ymd(),filter={kelas:'',dari:ymd(),sampai:ymd()};
+const app=$('#app');
+const fail=e=>alert('Gagal: '+(e?.message||'periksa data dan koneksi'));
+
+async function login(){
+  let list=[];
+  let daftar=[];
+  try{daftar=await db.daftar()}catch(e){fail(e)}
+  list=gabung(daftar);
+  const opsi=a=>a.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('');
+  app.innerHTML=`<div class="hero"><h1>Laporan Kegiatan Positif Liburan Sekolah</h1><small>Catatan ibadah dan kebiasaan baik harian</small></div><form class="stack" id="f">
+  <select id="kelas" required><option value="">Pilih kelas</option>${opsi(KELAS.map(k=>[k,k]))}</select>
+  <select id="nama" required disabled></select>
+  <input id="baru" placeholder="Ketik nama lengkapmu" maxlength="50" hidden>
+  <div class="pin"><input id="pw" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="PIN 6 angka" required><button type="button" class="alt" id="lihat">Lihat</button></div>
+  <small>PIN = tanggal, bulan, tahun lahir. Contoh 5 Maret 2014: 050314</small>
+  <button>Masuk</button></form>
+  <p><button class="alt" id="adm">Masuk sebagai admin</button></p>
+  ${IS_PREVIEW?'<p class="note">Mode preview. PIN semua siswa: 123456. Data tidak tersimpan permanen.</p>':''}`;
+  pilihTema(app);
+  const kelas=$('#kelas'),nama=$('#nama'),baru=$('#baru');
+  $('#lihat').onclick=e=>{const p=$('#pw'),buka=p.type==='password';p.type=buka?'text':'password';e.target.textContent=buka?'Sembunyi':'Lihat'};
+  kelas.onchange=()=>{
+    const a=list.filter(x=>x.kelas===kelas.value).sort((x,y)=>x.nama.localeCompare(y.nama));
+    nama.disabled=!kelas.value;
+    nama.innerHTML='<option value="">Pilih nama</option>'+opsi(a.map(x=>[x.em,x.nama]))+'<option value="+">Nama saya belum ada</option>';
+    nama.onchange();
+  };
+  nama.onchange=()=>{const b=nama.value==='+';baru.hidden=!b;baru.required=b};
+  $('#f').onsubmit=async e=>{e.preventDefault();
+    try{
+      let em=nama.value;
+      const pw=$('#pw').value;
+      if(em==='+'){
+        const n=baru.value.trim().replace(/\s+/g,' ');
+        if(slug(n).length<3)return alert('Tulis nama lengkap');
+        const kata=slug(n).split('-').filter(w=>w.length>2);
+        const mirip=list.find(x=>x.kelas===kelas.value&&slug(x.nama).split('-').filter(w=>kata.includes(w)).length>=Math.min(2,kata.length));
+        if(mirip&&!confirm('Sudah ada nama "'+mirip.nama+'". Kalau itu kamu, tekan Batal lalu pilih dari daftar. Tekan OK jika kamu orang yang berbeda.'))return;
+        em=kunci(kelas.value,n);
+        await db.add({em,nama:n,kelas:kelas.value},pw,true);
+      }
+      me=await db.login(em,pw);go('Hari ini');
+    }catch(err){alert(err?.code||!err?.message?'PIN salah atau akun belum aktif':err.message)}};
+  $('#adm').onclick=()=>{
+    app.innerHTML=`<h1>Admin</h1><form class="stack" id="a"><input id="id" placeholder="Email" autocapitalize="none" autocomplete="username" required><div class="pin"><input id="pw" type="password" placeholder="Password" autocomplete="current-password" required><button type="button" class="alt" id="lihat">Lihat</button></div><button>Masuk</button><button type="button" class="alt" id="back">Kembali</button></form>`;
+    $('#back').onclick=login;
+    $('#lihat').onclick=e=>{const p=$('#pw'),buka=p.type==='password';p.type=buka?'text':'password';e.target.textContent=buka?'Sembunyi':'Lihat'};
+    $('#a').onsubmit=async e=>{e.preventDefault();
+      try{me=await db.login($('#id').value.trim().toLowerCase(),$('#pw').value);go('Pantau')}catch{alert('Email atau password salah')}};
+  };
+}
+async function go(p){
+  page=p;
+  const menu=me.admin?['Pantau','Siswa','Akun']:['Hari ini','Riwayat','Rekap','Akun'];
+  app.innerHTML=`<p>${esc(me.nama)} ${esc(me.kelas||'')}</p><h1>${p}</h1><div id="v">Memuat…</div>
+  <nav>${menu.map(m=>`<button class="${m===p?'on':''}" data-p="${m}">${m}</button>`).join('')}</nav>`;
+  app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>go(b.dataset.p));
+  try{await view[p]($('#v'))}catch(e){fail(e)}
+}
+const view={
+  async 'Hari ini'(v){
+    const id=me.uid+'_'+tgl, d=await db.get(id)||{};
+    const label=(t,h)=>`<span>${t}<small>${h}</small></span>`;
+    const jam=k=>`<div class="row">${label('Sholat '+cap(k),'Ketik 4 angka, contoh 0445 menjadi 04:45')}<input type="text" class="waktu" name="${k}" inputmode="numeric" placeholder="HH:MM" maxlength="5" pattern="([01][0-9]|2[0-3]):[0-5][0-9]" title="Format HH:MM, contoh 04:45" aria-label="Waktu sholat ${k}" value="${esc(d[k]||'')}" ${d['udzur_'+k]?'disabled':''}><label class="udzur"><input type="checkbox" name="udzur_${k}" data-s="${k}" ${d['udzur_'+k]?'checked':''}>Berhalangan / udzur</label></div>`;
+    const cek=(k,h='Centang jika sudah dikerjakan')=>`<label class="row">${label(CEK[k],h)}<input type="checkbox" name="${k}" ${d[k]?'checked':''}></label>`;
+    const num=(k,t,h)=>`<label class="row">${label(t,h)}<input type="number" inputmode="numeric" name="${k}" min="0" max="999" value="${+d[k]||''}" ${k==='dhuha'&&KELAS_PUTRI.includes(me.kelas)&&d.udzur_subuh?'disabled':''}></label>`;
+    const surat=(n,t)=>`<div class="row">${label(t,'Pilih surat, lalu tulis nomor ayat')}<select name="surat${n}" aria-label="${t}"><option value="">Pilih surat</option>${SURAT.map((x,i)=>`<option value="${i+1}" ${d['surat'+n]==i+1?'selected':''}>${i+1}. ${x}</option>`).join('')}</select><input type="number" inputmode="numeric" name="ayat${n}" min="1" placeholder="Ayat" aria-label="Ayat ${t}" value="${+d['ayat'+n]||''}"></div>`;
+    const kartu=(j,w,isi)=>`<section class="kartu" style="--w:${w}"><h2>${j}</h2>${isi}</section>`;
+    const panjang=new Date(tgl+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    v.innerHTML=`<div class="hero"><small>${tgl===ymd()?'Hari ini':'Mengisi susulan'}</small><h1>${panjang}</h1><small>Lupa mengisi? Pilih tanggalnya di bawah (maksimal 7 hari ke belakang).</small><input type="date" id="t" aria-label="Pilih tanggal" value="${tgl}" min="${ymd(7)}" max="${ymd()}"></div>
+    <p>Target harian 100 poin. Skor tersimpan: <b>${d.skor??'belum diisi'}</b></p>${d.tanggal&&kurang(d).length?`<p class="note">${kurang(d).map(x=>'-'+POIN_MINUS+' '+x).join('<br>')}</p>`:''}<progress max="100" value="${d.skor||0}"></progress>
+    ${aturanPoin(KELAS_PUTRI.includes(me.kelas))}
+    <form id="f">${KELAS_PUTRI.includes(me.kelas)?`<section class="kartu" style="--w:#a8457a"><label class="row">${label('Berhalangan / udzur (haid)','Centang jika sedang haid, semua sholat hari itu ditandai udzur')}<input type="checkbox" id="haid" ${SHOLAT.every(k=>d['udzur_'+k])?'checked':''}></label></section>`:''}${kartu('Pagi','#3B5B92',jam('subuh')+cek('matsuratPagi','Centang setelah selesai dibaca')+num('dhuha','Sholat dhuha','Tulis jumlah rakaat, minimal 2'))}
+    ${kartu('Siang','#C9932E',jam('zuhur'))}
+    ${kartu('Sore','#c4632f',jam('asar')+cek('matsuratSore','Centang setelah selesai dibaca'))}
+    ${kartu('Malam','#4b3f8f',jam('magrib')+jam('isya'))}
+    ${kartu('Kegiatan positif harian','#0F5E4D','<div class="tilawah">'+num('tilawah','Tilawah Al-Qur\'an','Tulis jumlah halaman, minimal 2')+surat(1,'Mulai dari')+surat(2,'Sampai')+'</div>'+cek('olahraga')+cek('baca')+cek('kamar')+cek('ortu'))}
+    <button class="simpan">Simpan laporan</button></form>`;
+    $('#t').onchange=e=>{const t=e.target.value;if(t&&t>=ymd(7)&&t<=ymd()){tgl=t;go(page)}};
+    v.querySelectorAll('[data-s]').forEach(c=>c.onchange=()=>{const i=$('#f').elements[c.dataset.s];i.disabled=c.checked;if(c.checked)i.value='';
+      if(c.dataset.s==='subuh'&&KELAS_PUTRI.includes(me.kelas)){const h=$('#f').elements.dhuha;h.disabled=c.checked;if(c.checked)h.value=''}});
+    v.querySelectorAll('.waktu').forEach(i=>i.oninput=()=>{const n=i.value.replace(/\D/g,'').slice(0,4);let j=n.slice(0,2);
+        if(n.length===4&&i.name!=='subuh'){const h=+j;if(h>=1&&h<(i.name==='zuhur'?11:12))j=String(h+12)} // siang-malam otomatis format 24 jam
+        i.value=n.length>2?j+':'+n.slice(2):n});
+    const haid=$('#haid');
+    if(haid)haid.onchange=()=>v.querySelectorAll('[data-s]').forEach(c=>{c.checked=haid.checked;c.onchange()});
+    $('#f').onsubmit=async e=>{e.preventDefault();
+      const el=e.target.elements, x={uid:me.uid,tanggal:tgl,ts:new Date(tgl+'T00:00')};
+      for(const i of el)if(i.name)x[i.name]=i.type==='checkbox'?i.checked:i.type==='number'?+i.value:i.value;
+      if(x.surat1||x.surat2||x.ayat1||x.ayat2){
+        x.surat1=+x.surat1;x.surat2=+x.surat2;
+        if([1,2].some(n=>!x['surat'+n]||x['ayat'+n]<1||x['ayat'+n]>AYAT[x['surat'+n]-1]))return alert('Lengkapi surat dan ayat tilawah. Cek juga nomor ayatnya.');
+      }
+      x.udzur_dhuha=KELAS_PUTRI.includes(me.kelas)&&!!x.udzur_subuh;
+      x.skor=skor(x);x.ubah=Date.now();
+      try{await db.save(id,x,d.ubah||0);await go(page);alert('Laporan tersimpan: '+x.skor+' dari 100 poin')}
+      catch(err){if(err.message!=='BERUBAH')return fail(err);
+        await go(page);alert('Belum disimpan: laporan tanggal ini baru diubah dari perangkat lain. Data terbaru sudah dimuat, silakan isi lagi bagianmu lalu simpan.')}};
+  },
+  async Riwayat(v){
+    const a=(await db.mine(me.uid)).sort((x,y)=>y.tanggal.localeCompare(x.tanggal));
+    v.innerHTML=a.length?table(['Tanggal',...SHOLAT.map(cap),'Dhuha','Halaman','Bacaan','Skor'],a.map(x=>[x.tanggal,...SHOLAT.map(k=>x['udzur_'+k]?'udzur':x[k]||'-'),x.udzur_dhuha?'udzur':x.dhuha,x.tilawah,bacaan(x),x.skor])):'Belum ada data.';
+  },
+  async Rekap(v){
+    const a=await db.mine(me.uid);
+    v.innerHTML=[7,30].map(n=>{const s=a.filter(x=>x.tanggal>=ymd(n-1)&&x.tanggal<=ymd());const r=Math.round(s.reduce((t,x)=>t+x.skor,0)/n);
+      return `<h2>${n} hari terakhir</h2><p>Terisi ${s.length} hari, rata-rata ${r} poin</p><progress max="100" value="${r}"></progress>`}).join('');
+  },
+  async Akun(v){
+    v.innerHTML=`<p>${me.admin?'Administrator':'Kelas '+esc(me.kelas)}</p><p><button id="out">Keluar</button></p>`;
+    pilihTema(v);
+    $('#out').onclick=async()=>{await db.logout();me=null;tgl=ymd();login()};
+  },
+  async Siswa(v){
+    const u=(await db.users()).sort((a,b)=>(a.kelas+a.nama).localeCompare(b.kelas+b.nama));
+    v.innerHTML=`<form id="f" class="stack"><input name="nama" placeholder="Nama lengkap" required><select name="kelas" required>${KELAS.map(k=>`<option>${k}</option>`).join('')}</select><input name="pin" placeholder="PIN (tanggal lahir, 6 angka)" pattern="[0-9]{6}" required><button>Tambah siswa</button></form>
+    ${u.map((s,i)=>`<div class="row"><span>${esc(s.nama)}<br><small>kelas ${esc(s.kelas)}${s.aktif?'':', nonaktif'}</small></span><span><button class="alt" data-k="${i}">Ubah kelas</button> <button class="alt" data-a="${i}">${s.aktif?'Nonaktifkan':'Aktifkan'}</button></span></div>`).join('')||'<p>Belum ada data.</p>'}`;
+    const run=async f=>{try{await f();go(page)}catch(e){fail(e)}};
+    $('#f').onsubmit=e=>{e.preventDefault();const {pin,...x}=Object.fromEntries(new FormData(e.target));
+      x.nama=x.nama.trim();x.em=kunci(x.kelas,x.nama);if(u.some(s=>s.em===x.em))return alert('Nama sudah terdaftar di kelas ini');run(()=>db.add(x,pin))};
+    v.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const s=u[b.dataset.k],k=prompt('Kelas baru',s.kelas);if(k)run(()=>db.edit(s.uid,{kelas:k.trim()}))});
+    v.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const s=u[b.dataset.a];run(()=>db.edit(s.uid,{aktif:!s.aktif}))});
+  },
+  async Pantau(v){
+    const [reg,l]=await Promise.all([db.users(),db.range(filter.dari,filter.sampai)]);
+    const u=gabung(reg);
+    const kelas=[...new Set(u.map(s=>s.kelas))].sort();
+    const s=u.filter(x=>x.aktif&&(!filter.kelas||x.kelas===filter.kelas||(filter.kelas.length===1&&x.kelas.startsWith(filter.kelas))));
+    const head=['Nama','Kelas','Hari terisi','Total poin','Rata-rata'];
+    const rows=s.map(x=>{const a=l.filter(r=>r.uid===x.uid);return [x.nama,x.kelas,a.length,a.reduce((t,r)=>t+r.skor,0),a.length?Math.round(a.reduce((t,r)=>t+r.skor,0)/a.length)+' poin':'-']});
+    const keys=['tanggal',...SHOLAT,...SHOLAT.map(k=>'udzur_'+k),'udzur_dhuha','dhuha','tilawah','surat1','ayat1','surat2','ayat2',...Object.keys(CEK),'skor'];
+    v.innerHTML=`<div class="stack"><select id="kelas"><option value="">Semua kelas</option>${[7,8,9].map(n=>`<option value="${n}">Semua kelas ${n}</option>`).join('')}${kelas.map(k=>`<option>${esc(k)}</option>`).join('')}</select>
+    <label>Dari <input type="date" id="dari" value="${filter.dari}"></label><label>Sampai <input type="date" id="sampai" value="${filter.sampai}"></label><button id="csv">Unduh CSV rinci</button></div>
+    ${grafik(s,l,filter.kelas.length<=1)}${table(head,rows)}`;
+    $('#kelas').value=filter.kelas;
+    ['kelas','dari','sampai'].forEach(k=>$('#'+k).onchange=e=>{filter[k]=e.target.value;go(page)});
+    $('#csv').onclick=()=>{
+      const q=c=>{c=String(c??'');if(/^[=+\-@]/.test(c))c="'"+c;return '"'+c.replace(/"/g,'""')+'"'};
+      const out=[['nama','kelas',...keys]];
+      for(const r of l){const x=s.find(y=>y.uid===r.uid);if(x)out.push([x.nama,x.kelas,...keys.map(k=>k.startsWith('surat')&&r[k]?SURAT[r[k]-1]:r[k])])}
+      const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+out.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='mutabaah.csv';a.click();
+    };
+  }
+};
+function grafik(s,l,antarKelas){
+  const ids=new Set(s.map(x=>x.uid)), r=l.filter(x=>ids.has(x.uid)), isi=new Set(r.map(x=>x.uid)).size;
+  const pct=(a,b)=>b?Math.round(a/b*100):0;
+  const bar=(n,p,k)=>`<div class="bar"><span>${esc(n)}</span><i><b style="width:${p}%"></b></i><em>${k??p+'%'}</em></div>`;
+  const kartu=(j,c)=>`<section class="kartu"><h2>${j}</h2>${c}</section>`;
+  const perKelas=[...new Set(s.map(x=>x.kelas))].sort().map(k=>{const u=new Set(s.filter(x=>x.kelas===k).map(x=>x.uid)),a=r.filter(x=>u.has(x.uid));
+    const m=a.length?Math.round(a.reduce((t,x)=>t+x.skor,0)/a.length):0;return bar(k,m,m+' poin')}).join('');
+  const item=(n,ok,boleh=()=>true)=>{const a=r.filter(boleh);return bar(n,pct(a.filter(ok).length,a.length))};
+  const amalan=SHOLAT.map(k=>item(cap(k),x=>x[k],x=>!x['udzur_'+k])).join('')
+    +item('Dhuha',x=>x.dhuha>=2,x=>!x.udzur_dhuha&&!SHOLAT.every(k=>x['udzur_'+k]))+item('Tilawah',x=>x.tilawah>=2)
+    +Object.entries(CEK).map(([k,n])=>item(n,x=>x[k])).join('');
+  const p=pct(isi,s.length);
+  const ikutKelas=[...new Set(s.map(x=>x.kelas))].sort().map(k=>{const a=s.filter(x=>x.kelas===k),n=a.filter(x=>r.some(y=>y.uid===x.uid)).length;
+    return bar(k,pct(n,a.length),`${n}/${a.length}`)}).join('');
+  const poin=s.map(x=>{const a=r.filter(y=>y.uid===x.uid);return {n:`${x.nama} (${x.kelas})`,m:a.length?Math.round(a.reduce((t,y)=>t+y.skor,0)/a.length):null}})
+    .sort((a,b)=>(b.m??-1)-(a.m??-1)||a.n.localeCompare(b.n)).map(x=>bar(x.n,x.m??0,x.m??'-')).join('');
+  return kartu('Partisipasi',`<div class="donat" style="--p:${p}" role="img" aria-label="${p}% siswa sudah mengisi"><span>${p}%</span></div><p>${isi} siswa sudah mengisi, ${s.length-isi} belum.</p>`)
+    +(antarKelas?kartu('Partisipasi per kelas (sudah mengisi / jumlah siswa)',ikutKelas):'')
+    +kartu('Poin tiap siswa (rata-rata per hari terisi)',`<div style="max-height:420px;overflow:auto">${poin}</div>`)
+    +(r.length?kartu('Rata-rata skor per kelas',perKelas)+kartu('Pelaksanaan per amalan',amalan):'<p>Grafik skor muncul setelah ada laporan pada rentang tanggal ini.</p>');
+}
+function table(h,r){return `<div class="tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.map(a=>`<tr>${a.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`}
+login();
+</script>
+</body>
+</html>
